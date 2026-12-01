@@ -3,27 +3,34 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#000000">
 
         <title>odpay — personal site</title>
-        <meta name="description" content="odpay's personal website. Reach out via Signal or Discord, grab the PGP key, donate with Monero or Bitcoin, and find friends' sites.">
+        <meta name="description" content="odpay's personal site. Minecraft 2b2t player, exploiter and developer. Signal, Discord, X, GitHub, PGP key, and Monero and Bitcoin addresses.">
         <meta name="author" content="odpay">
         <link rel="canonical" href="https://odpay.net/">
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+        <link rel="alternate icon" href="/88x31.gif" type="image/gif">
+        <link rel="me" href="https://github.com/odpay">
 
         <!-- link previews -->
         <meta property="og:type" content="profile">
         <meta property="og:site_name" content="odpay">
         <meta property="og:title" content="odpay — personal site">
-        <meta property="og:description" content="odpay's personal website. Signal, Discord, PGP, and donation addresses.">
+        <meta property="og:description" content="odpay's personal site. Signal, Discord, PGP key, and donation addresses.">
         <meta property="og:url" content="https://odpay.net/">
         <meta property="og:image" content="https://odpay.net/88x31.gif">
         <meta property="og:image:width" content="88">
         <meta property="og:image:height" content="31">
+        <meta property="og:profile:username" content="odpay">
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="odpay — personal site">
-        <meta name="twitter:description" content="odpay's personal website. Signal, Discord, PGP, and donation addresses.">
+        <meta name="twitter:description" content="odpay's personal site. Signal, Discord, PGP key, and donation addresses.">
 
-        <!-- tells google this site is the "odpay" entity, not okiedokiepay -->
+        <!-- tells google that odpay.net is the "odpay" entity, and that it is one person,
+             not the okiedokie / od-pay businesses that also show up for the name -->
         <script type="application/ld+json">
         {
             "@context": "https://schema.org",
@@ -34,20 +41,24 @@
                     "url": "https://odpay.net/",
                     "name": "odpay",
                     "alternateName": ["odpay.net", "odpay dot net"],
-                    "description": "odpay's personal website.",
-                    "inLanguage": "en"
+                    "description": "odpay's personal site.",
+                    "inLanguage": "en",
+                    "publisher": { "@id": "https://odpay.net/#person" }
                 },
                 {
                     "@type": "Person",
                     "@id": "https://odpay.net/#person",
                     "name": "odpay",
-                    "alternateName": ["odpay.net", "odpay.88"],
+                    "alternateName": ["odpay.88", "odpay.net"],
                     "url": "https://odpay.net/",
-                    "description": "odpay — personal site, PGP key, and contact details.",
+                    "description": "odpay is a Minecraft 2b2t player, exploiter and developer, known for the group Zenith and for Fifth Column.",
                     "mainEntityOfPage": { "@id": "https://odpay.net/#website" },
+                    "knowsAbout": ["Minecraft", "2b2t", "exploiting", "griefing", "server administration"],
                     "sameAs": [
                         "https://github.com/odpay",
-                        "https://discord.com/users/875502988288991264"
+                        "https://x.com/odpay",
+                        "https://discord.com/users/875502988288991264",
+                        "https://2b2t.miraheze.org/wiki/Odpay"
                     ]
                 }
             ]
@@ -58,28 +69,31 @@
         <!-- ^^^ non self-hosted umami instance, very privacy compliant. no google 😊 -->
     </head>
     <body>
-        <h1>
-            hi
-        </h1>
+        <h1>odpay</h1>
+        <p>
+            hi, i'm odpay. i play <strong>2b2t</strong> — exploits, griefs and the occasional bit of
+            dev work — and i run <a href="https://zenith.hosting/">Zenith Hosting</a>.
+            signal is the fastest way to reach me.
+        </p>
+
+        <h2 id="contact">contact</h2>
         Signal [preferred]: @odpay.88 <br>
         discord: <a href="https://discord.com/users/875502988288991264" rel="me">odpay</a> <br>
-        Github: <a href="https://github.com/odpay" rel="me">odpay</a>
+        X: <a href="https://x.com/odpay" rel="me">@odpay</a> <br>
+        Github: <a href="https://github.com/odpay" rel="me">odpay</a> <br>
+        PGP: <a href="pgp.txt">pgp.txt</a>
+
+        <h2>elsewhere</h2>
+        <a href="about/">about odpay</a><br>
+        <a href="https://zenith.hosting/">Zenith Hosting</a>
         <br>
-        <h3>
-        <a href="https://zenith.hosting/">Zenith</a>
-        </h3>
-        <h3>
-            <a href="pgp.txt">PGP</a>
-        </h3><br>
-        <h2>
-            Donate
-        </h2>
+
+        <h2 id="donate">donate</h2>
         Monero (XMR): 48odpay8eEuDZFNRDgUnKXV6C4DCVcyiG3N254DrayPvgUVPZvK3rLr3UNxgM13NVwPyrU9C1VgzDSxGiLsgTL5m7J7d39k
         <br>
         Bitcoin (BTC): 1odpaydfxCGjfTQxJEzq8nMfd9PQqZQXW
-        <h2>
-            Friends
-        </h2>
+
+        <h2 id="friends">friends</h2>
         <p>
             platonic computer pals
         </p>
