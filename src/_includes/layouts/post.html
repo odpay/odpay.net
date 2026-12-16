@@ -1,0 +1,18 @@
+---
+layout: layouts/base.html
+---
+<article>
+	<h1>{{ title | escape }}</h1>
+	{% assign dateIso = date | isoDate %}
+	{% assign updatedIso = updated | default: date | isoDate %}
+	<p>
+		<time datetime="{{ dateIso }}">{{ date | readableDate }}</time>
+		| {{ content | readingTime }} min read
+		{% if updated %}{% if updatedIso != dateIso %}
+		| updated <time datetime="{{ updatedIso }}">{{ updated | readableDate }}</time>
+		{% endif %}{% endif %}
+	</p>
+	{{ content }}
+	<hr>
+	<p><a href="/blog/">back to blog</a></p>
+</article>

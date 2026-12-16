@@ -29,18 +29,28 @@
     </head>
     <body>
         <h1>
-            hi
+            odpay.net
         </h1>
-        Signal [preferred]: @odpay.88 <br>
-        discord: <a href="https://discord.com/users/875502988288991264" rel="me">odpay</a> <br>
-        Github: <a href="https://github.com/odpay" rel="me">odpay</a>
-        <br>
+        <h3>
+            <a href="/blog/">Blog</a>
+        </h3>
+        {% if collections.posts.size > 0 %}
+        <ul>
+            {% for post in collections.posts %}{% if forloop.index <= 3 %}
+            <li><a href="{{ post.url }}">{{ post.data.title | escape }}</a> ({{ post.date | isoDate }})</li>
+            {% endif %}{% endfor %}
+        </ul>
+        {% endif %}
         <h3>
         <a href="https://zenith.hosting/">Zenith</a>
         </h3>
         <h3>
             <a href="pgp.txt">PGP</a>
-        </h3><br>
+        </h3>
+        Signal [preferred]: @odpay.88 <br>
+        discord: <a href="https://discord.com/users/875502988288991264" rel="me">odpay</a> <br>
+        Github: <a href="https://github.com/odpay" rel="me">odpay</a>
+        <br>
         <h2>
             Donate
         </h2>

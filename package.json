@@ -1,0 +1,15 @@
+{
+  "name": "odpay.net",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "odpay.net static site and blog, built with Eleventy",
+  "scripts": {
+    "build": "rm -rf _site && eleventy",
+    "dev": "eleventy --serve",
+    "clean": "rm -rf _site"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
